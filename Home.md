@@ -5,7 +5,7 @@ Welcome to the GitHub Wiki for the FSAE - DDPG Racing Car in Pybullet project! T
 ## Table of Contents
 
 - [Simulation](#simulation)
-- [Computer Vision](#Computer Vision)
+- [Detection](#Detection)
 - [Training](#training)
 - [Testing](#testing)
 - [Reinforcement Learning Parameters](#reinforcement-learning-parameters)
@@ -14,7 +14,8 @@ Welcome to the GitHub Wiki for the FSAE - DDPG Racing Car in Pybullet project! T
 
 The [Simulation](https://github.com/Gibson431/ai-in-robotics-41118/wiki/Simulation) section provides an overview of the PyBullet physics simulation environment used in this project. It covers the race track setup, car dynamics, and any customizations or modifications made to the simulation environment.
 
-## Computer Vision
+## Detection
+[Detection](https://github.com/Gibson431/ai-in-robotics-41118/wiki/Detection)
 
 ## Training
 
