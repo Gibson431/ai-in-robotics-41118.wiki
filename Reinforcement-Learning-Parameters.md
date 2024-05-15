@@ -12,7 +12,7 @@ The actor network is a fully-connected neural network with architecture as follo
 
 ReLu activation functions are used on the hidden layers and a tanh activation function is used on the output layer. 
 
-![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/bfd60f4b-5201-4a03-aa7d-e9ee47b3fccd)
+<img width="427" alt="image" src="https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/62950533-4aa9-4890-91d6-5eda61858cde">
 
 Note the above image shows smaller hidden layers for the sake of illustration. 
 
