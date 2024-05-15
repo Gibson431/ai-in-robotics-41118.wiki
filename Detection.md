@@ -38,6 +38,6 @@ The transfer learning was successful as indicated by the promising results withi
 
 The high true positive rates for the blue and yellow cone classes are of most interest here, as those cones are the ones that will be placed in the world. It is also noted that for this case the false negatives are of less importance given that there will be no additional objects in the world for the detector to confuse. As such, this confusion matrix was deemed acceptable. In a more complex environment, further training would likely yield a better model, this is indicated by the loss curves shown below. 
 
-![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/3e332699-f677-4261-bbf4-c0ff9e44258d)
+![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/f3becf7a-a7ee-44cc-bab9-50e29e85b72f)
 
 Whilst the curves have begun to level out, they all still have room for improvement. 
