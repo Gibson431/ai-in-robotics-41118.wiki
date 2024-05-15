@@ -1,40 +1,43 @@
 # Object Detection
 
-This section covers the object detection component of the project, which is responsible for identifying and localizing objects in the racing environment.
+An object detection model has been embedded in this system which allows the vehicle to identify FSAE cones within the scene. 
+
+![Detection](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/7f9f63e8-7a9b-4b7e-86c1-8094ea59859c)
 
 ## Object Detection Approach
 
-Describe the approach used for object detection, such as:
+The system utilises a custom-trained [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5) network. The network was trained on the [FSOCO](https://universe.roboflow.com/fmdv/fsoco-kxq3s) dataset, a collection of over 7000 training images and over 2000 testing and validation images. 
 
-- Deep learning-based object detection (e.g., YOLO, Faster R-CNN, SSD)
-- Traditional computer vision techniques (e.g., feature-based object detection)
+This allowed the model to successfully be able to detect Formula Student style blue, yellow and orange cones from in-context images over a range of domains - enabling effective real2sim performance transfer. 
 
 ## Object Classes
 
 List the different classes of objects that the object detection system is designed to detect, such as:
 
-- Other vehicles
-- Pedestrians
-- Traffic signs
-- Obstacles (cones, barriers, etc.)
+- Blue Cone
+- Large Orange Cone
+- Orange Cone
+- Unknown Cone
+- Yellow Cone
 
 ## Object Detection Pipeline
 
-Explain the end-to-end pipeline for object detection, including:
+For this project, the object detector has been packaged into a standalone class. This detector has been built into the simulation environment and can be enabled by creating the simulation as follows: 
 
-- Input data preprocessing
-- Running the object detection model
-- Post-processing and filtering of detections
-- Integration with the simulation or control system
+`env = RandomTrackEnv(render_mode='detections')`
 
-## Model Architecture and Training
+Doing so will display a separate window showing the real-time detections rendered at every step of the simulation. 
 
-If a deep learning-based object detection model is used, provide details on:
-
-- The model architecture (e.g., YOLO-v3, Faster R-CNN with ResNet backbone)
-- Training dataset and data augmentation techniques
-- Training procedure and hyperparameters
+At this stage, the reprojection algorithm does not yield accurate data. 
 
 ## Performance and Evaluation
 
-Discuss the perform
+The transfer learning was successful as indicated by the promising results within the resultant confusion matrix as evaluated on the testing dataset. 
+
+![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/7431b42a-70bd-4366-ad81-8a815b00764c)
+
+The high true positive rates for the blue and yellow cone classes are of most interest here, as those cones are the ones that will be placed in the world. It is also noted that for this case the false negatives are of less importance given that there will be no additional objects in the world for the detector to confuse. As such, this confusion matrix was deemed acceptable. In a more complex environment, further training would likely yield a better model, this is indicated by the loss curves shown below. 
+
+![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/3e332699-f677-4261-bbf4-c0ff9e44258d)
+
+Whilst the curves have begun to level out, they all still have room for improvement. 
