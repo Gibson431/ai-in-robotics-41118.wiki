@@ -4,12 +4,19 @@ This section provides an in-depth explanation of the parameters used in the DDPG
 
 ## Actor Network Architecture
 
-Describe the architecture of the neural network used for the actor (policy) model, including:
+The actor network is a fully-connected neural network with architecture as follows: 
+* 8 input neurons
+* 256 hidden neurons
+* ReLu activation layer
+* 256 hidden neurons
+* ReLu activation layer
+* 256 hidden neurons
+* Tanh activation layer
+* 2 output neurons
 
-- Input and output dimensions
-- Number of layers and layer types
-- Activation functions
-- Weight initialization strategies
+![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/bfd60f4b-5201-4a03-aa7d-e9ee47b3fccd)
+
+Note the above image shows smaller hidden layers for the sake of illustration. 
 
 ## Critic Network Architecture
 
