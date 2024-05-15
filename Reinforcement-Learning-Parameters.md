@@ -7,12 +7,10 @@ This section provides an in-depth explanation of the parameters used in the DDPG
 The actor network is a fully-connected neural network with architecture as follows: 
 * 8 input neurons
 * 256 hidden neurons
-* ReLu activation layer
 * 256 hidden neurons
-* ReLu activation layer
-* 256 hidden neurons
-* Tanh activation layer
 * 2 output neurons
+
+ReLu activation functions are used on the hidden layers and a tanh activation function is used on the output layer. 
 
 ![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/bfd60f4b-5201-4a03-aa7d-e9ee47b3fccd)
 
@@ -20,31 +18,26 @@ Note the above image shows smaller hidden layers for the sake of illustration.
 
 ## Critic Network Architecture
 
-Describe the architecture of the neural network used for the critic (value function) model, including:
+The critic network is a fully-connected neural network with architecture as follows: 
+* 10 input neurons
+* 256 hidden neurons
+* 256 hidden neurons
+* 1 output neurons
 
-- Input and output dimensions
-- Number of layers and layer types
-- Activation functions
-- Weight initialization strategies
+ReLu activation functions are used on the hidden layers. 
+
+<img width="462" alt="image" src="https://github.com/Gibson431/ai-in-robotics-41118/assets/69025240/d64eb287-4fc3-47b7-a91f-cb1c8f52532b">
+
+Note the above image shows smaller hidden layers for the sake of illustration. 
 
 ## DDPG Hyperparameters
 
-Explain the various hyperparameters used in the DDPG algorithm implementation, such as:
-
-- Actor and critic learning rates
-- Discount factor
-- Soft update rates for target networks
-- Exploration noise parameters
+- The ADAM optimiser was used for both networks. 
+- Actor and critic learning rates were set to 0.0001 and 0.001, respectively. These were set low to prevent overfitting, helping the model generalise over any track condition. Further it was enabled by the momentum present in the ADAM optimiser, preventing getting stuck in local minima. 
+- A discount factor of 0.99 was used to encourage the model to think long-term.
+- A soft update rate of 0.005 was used to stabilise learning over frequent target network updates, as is typical for DDPG learning. 
 
 ## Other Implementation Details
 
-If there are any other relevant implementation details or techniques used in the reinforcement learning algorithm, document them here. For example:
+To improve training, an epsilon greedy exploitation algorithm was implemented. More details can be found in the [Training Page](https://github.com/Gibson431/ai-in-robotics-41118/wiki/Training)
 
-- Batch normalization
-- Gradient clipping
-- Prioritized experience replay
-
-## Resources
-
-- [Source code for DDPG implementation](link-to-relevant-source-code)
-- [References or research papers related to DDPG](link-to-relevant-papers)
