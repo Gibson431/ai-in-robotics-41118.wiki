@@ -64,8 +64,3 @@ The training model will save weights every 10 episodes if the average goal is la
 The training has been structured to award points to the car for moving further along the track than its previous position. Points will be taken away if the car is not moving forward or stopped. 
 
 Imitation learning was used prior to training through the use of teleoperation to build the initial replay buffer. 
-
-## Resources
-
-- [Source code for training pipeline](link-to-relevant-source-code)
-- [Examples of training configurations](link-to-config-examples)
