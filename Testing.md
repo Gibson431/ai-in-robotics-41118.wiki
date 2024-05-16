@@ -4,36 +4,39 @@ This section explains how to evaluate the performance of the trained DDPG agent 
 
 ## Setting up the Testing Environment
 
-Provide instructions for setting up the testing environment, including:
+1. Loading the trained agent model
+- Ensure you have trained the model and the weights have been saved. 
+- Initialize the agent and use the `agent.load_weights()` function
 
-- Loading the trained agent model
-- Configuring the simulation for testing
+2. Configuring the simulation for testing and load a random track. Change 
+
+![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/125931151/aec0436c-27bd-4ae9-b950-1e975c400bb1)
+
+![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/125931151/23239bbb-3a2e-4526-ad26-cf37149a08a8)
+
 
 ## Running Evaluation Scenarios
 
-Describe the various evaluation scenarios that can be run, such as:
-
-- Time trials
-- Obstacle courses
-- Randomized track configurations
+You can evaluate the agent's performance in various tracks by generation of random track configurations to test the agent's adaptability and generalization abilities.
 
 ## Performance Metrics
+Two main performance metrics to use: 
 
-Explain the different performance metrics used to evaluate the agent, such as:
-
-- Lap times
-- Percentage of track completed
-- Stability and smoothness of control
+- Number of points scored
+- Stability and smoothness of control (visual) 
 
 ## Visualizing and Analyzing Results
 
-Discuss methods for visualizing and analyzing the agent's performance during testing, such as:
+Visualize and analyze the agent's performance using various tools and techniques:
 
-- Rendering the simulation
-- Plotting performance metrics
-- Generating reports or logs
+1. Rendering the simulation
+- Render the simulation environment to visually inspect the agent's behavior.
+- Capture videos or screenshots to document the agent's performance.
 
-## Resources
+2. Plotting performance metrics
+- Plot rewards over time
+- Use line plots, histograms, or box plots to visualize the data.
 
-- [Source code for testing pipeline](link-to-relevant-source-code)
-- [Example evaluation scenarios](link-to-evaluation-examples)
+3. Generating reports or logs
+- Generate comprehensive reports summarizing the testing results.
+- Log episode rewards
