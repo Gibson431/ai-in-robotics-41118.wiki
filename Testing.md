@@ -40,3 +40,10 @@ Visualize and analyze the agent's performance using various tools and techniques
 3. Generating reports or logs
 - Generate comprehensive reports summarizing the testing results.
 - Log episode rewards
+
+[Sample Video - Speedy and Smooth](https://studentutsedu.sharepoint.com/:v:/s/AIRoboticsProject/EctRCuhM6ApOogzdVKJ0MdQBwbB3SBtoGVKI71tRU_0sOw?e=plGYd3)
+
+[Sample Video - Jittery](https://studentutsedu.sharepoint.com/:v:/s/AIRoboticsProject/EVZS17Xtp5tHvDgMINtXOuoBjuLZaifR7LGV2U00plZzQA?e=gmeXHK)
+
+[Sample Video - Slow](https://studentutsedu.sharepoint.com/:v:/s/AIRoboticsProject/ESQ-MH0qOdtGnT7hBQQXov4BzyNDL7QjK6OZsBonR8dcZA?e=SnAvkY)
+
