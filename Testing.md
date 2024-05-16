@@ -41,6 +41,9 @@ Visualize and analyze the agent's performance using various tools and techniques
 - Generate comprehensive reports summarizing the testing results.
 - Log episode rewards
 
+***
+Must be a UTS student/staff to view these videos due to the required privacy settings. Be sure to log in using UTS credentials
+
 [Sample Video - Speedy and Smooth](https://studentutsedu.sharepoint.com/:v:/s/AIRoboticsProject/EctRCuhM6ApOogzdVKJ0MdQBwbB3SBtoGVKI71tRU_0sOw?e=plGYd3)
 
 [Sample Video - Jittery](https://studentutsedu.sharepoint.com/:v:/s/AIRoboticsProject/EVZS17Xtp5tHvDgMINtXOuoBjuLZaifR7LGV2U00plZzQA?e=gmeXHK)
