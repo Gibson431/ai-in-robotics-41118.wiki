@@ -34,7 +34,7 @@ The exploration strategy used in this training is epsilon greedy. This will swit
 
 `greedy = EpsilonGreedy(1, 0.1, 0.001, num_episodes, 0.4)`
 
-This indicates that the epsilon will start at 1 (100% exploration) and end at 0.1. After each training episode, the epsilon will degrade 0.001 for a maximum of num_episodes. The final input (0.4) is used to create a normal distribution's maximum for random values to select for the car's turning. 
+This indicates that the epsilon will start at 1 (100% exploration) and end at 0.1. After each training episode, the epsilon will degrade 0.001 for a maximum of num_episodes. The final input (0.4) is the standard deviation for the normal distribution used in the vehicle's exploration phase. 
 
 ![image](https://github.com/Gibson431/ai-in-robotics-41118/assets/125931151/6ba0fd1f-894c-41a2-9a61-1151da641ed6)
 
@@ -63,4 +63,4 @@ The training model will save weights every 10 episodes if the average goal is la
 
 The training has been structured to award points to the car for moving further along the track than its previous position. Points will be taken away if the car is not moving forward or stopped. 
 
-Imitation learning was used prior to training through the use of teleoperation to build the initial replay buffer. 
+Teleoperation was used to prefill the replay buffer, helping to bootstrap the model, speeding up convergence. 
