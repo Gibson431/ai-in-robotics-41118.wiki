@@ -12,7 +12,7 @@ This allowed the model to successfully be able to detect Formula Student style b
 
 ## Object Classes
 
-List the different classes of objects that the object detection system is designed to detect, such as:
+The different objects that the system can detect are as follows: 
 
 - Blue Cone
 - Large Orange Cone
@@ -28,7 +28,7 @@ For this project, the object detector has been packaged into a standalone class.
 
 Doing so will display a separate window showing the real-time detections rendered at every step of the simulation. 
 
-At this stage, the reprojection algorithm does not yield accurate data. 
+Further, setting this mode will cause the system to reproject the cone bounding boxes into the car's local x,y coordinates. This is done using the pinhole projection model and the use of Pybullet's depth image. These X,Y coordinates serve as the input to the pre-trained model and accurately match the ground truth readings.  
 
 ## Performance and Evaluation
 
