@@ -15,7 +15,8 @@ Welcome to the GitHub Wiki for the FSAE - DDPG Racing Car in Pybullet project! T
 The [Simulation](https://github.com/Gibson431/ai-in-robotics-41118/wiki/Simulation) section provides an overview of the PyBullet physics simulation environment used in this project. It covers the race track setup, car dynamics, and any customizations or modifications made to the simulation environment.
 
 ## Detection
-[Detection](https://github.com/Gibson431/ai-in-robotics-41118/wiki/Detection)
+
+The [Detection](https://github.com/Gibson431/ai-in-robotics-41118/wiki/Detection) section provides an overview on the YOLOv5 powered object detection system that is used to mark the lanes for this project. It covers the training process, results analysis and reprojection methods. 
 
 ## Training
 
