@@ -8,7 +8,7 @@ An object detection model has been embedded in this system which allows the vehi
 
 The system utilises a custom-trained [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5) network. The network was trained on the [FSOCO](https://universe.roboflow.com/fmdv/fsoco-kxq3s) dataset, a collection of over 7000 training images and over 2000 testing and validation images. 
 
-This allowed the model to successfully be able to detect Formula Student style blue, yellow and orange cones from in-context images over a range of domains - enabling effective real2sim performance transfer. 
+This allowed the model to successfully detect Formula Student style blue, yellow and orange cones from in-context images over a range of domains - enabling effective real2sim performance transfer. 
 
 ## Object Classes
 
