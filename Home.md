@@ -1,8 +1,5 @@
 # FSAE - DDPG Racing Car in Pybullet
 
-# Final Video Demonstration 
-https://youtu.be/YQ0deGengaM 
-
 Welcome to the GitHub Wiki for the FSAE - DDPG Racing Car in Pybullet project! This Wiki serves as the comprehensive documentation for the project, covering various aspects of its implementation and usage.
 
 ## Table of Contents
